@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackBerry SECURE X | The Professional Standard.</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+    <!-- Tailwind Configuration (New Blue/Grey/Silver/White palette) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bb-dark': '#171717',     // Dark Grey (Neutral 900)
+                        'bb-base': '#262626',     // Medium Grey (Neutral 800) for cards
+                        'bb-accent': '#006fba',   // BlackBerry Blue
+                        'bb-secondary': '#0ea5e9', // Light Blue (Sky 500)
+                        'bb-silver': '#a3a3a3',  // Silver (Neutral 400)
+                        'bb-border': '#404040',  // Grey (Neutral 700)
+                        'bb-white': '#F9FAFB'      // White
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bb-dark text-bb-white antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-bb-dark/95 backdrop-blur-sm shadow-xl border-b border-bb-border">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="text-2xl font-black tracking-wider text-bb-white">
+                <span class="text-bb-accent">B</span>lackBerry
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#features" class="text-neutral-300 hover:text-bb-accent transition duration-300 font-medium">Features</a>
+                <a href="#design" class="text-neutral-300 hover:text-bb-accent transition duration-300 font-medium">Design & Specs</a>
+                <a href="#productivity" class="text-neutral-300 hover:text-bb-accent transition duration-300 font-medium">Productivity</a>
+                <a href="#assistant" class="text-neutral-300 hover:text-bb-accent transition duration-300 font-medium">AI Assistant</a>
+                <a href="#preorder" class="text-neutral-300 hover:text-bb-accent transition duration-300 font-medium">Pre-Order</a>
+            </div>
+
+            <!-- CTA Button -->
+            <a href="#preorder" class="hidden md:block bg-bb-accent hover:bg-blue-800 transition duration-300 text-white py-2 px-6 rounded-full shadow-lg font-semibold transform hover:scale-105">
+                Buy Now
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section: Introducing the Phone -->
+        <section class="relative overflow-hidden pt-20 pb-20 md:pt-40 md:pb-56 text-center">
+            <!-- Background gradient for premium look -->
+            <div class="absolute inset-0 z-0 opacity-10" style="background: radial-gradient(circle at 75% 25%, #006fba40, transparent 50%), radial-gradient(circle at 25% 75%, #0ea5e940, transparent 50%);"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <h2 class="text-lg uppercase tracking-widest text-bb-accent mb-4">Introducing the Legend Reborn</h2>
+                <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight mb-8">
+                    The <span class="text-bb-accent">SECURE X</span>
+                </h1>
+                <p class="text-2xl text-bb-silver max-w-4xl mx-auto mb-12">
+                    Professional-grade productivity meets unbreachable security. The **physical keyboard**—perfected.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#preorder" class="bg-bb-accent hover:bg-blue-800 transition duration-300 text-white py-4 px-12 rounded-full shadow-2xl font-bold text-lg transform hover:-translate-y-1">
+                        Pre-Order Now ($899)
+                    </a>
+                    <a href="#design" class="border border-bb-border hover:border-bb-accent hover:text-bb-accent transition duration-300 text-white py-4 px-12 rounded-full font-medium text-lg">
+                        View Full Specs
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mockup Image of the Phone -->
+            <div class="mt-16 md:mt-24 max-w-2xl mx-auto relative z-10">
+                 <!-- Placeholder for a dark, sleek phone with a visible keyboard -->
+                <img src="https://placehold.co/1000x500/006fba/171717?text=BlackBerry+SECURE+X+Front+View"
+                     alt="Mockup of the new BlackBerry SECURE X smartphone with physical keyboard and a large screen."
+                     class="rounded-3xl shadow-[0_30px_60px_-15px_rgba(0,111,186,0.3)] w-full h-auto object-cover transform scale-105 transition duration-700 hover:scale-100"
+                     onerror="this.onerror=null; this.src='https://placehold.co/1000x500/006fba/171717?text=BlackBerry+SECURE+X+Concept';"
+                >
+            </div>
+        </section>
+
+        <!-- Key Features Section -->
+        <section id="features" class="py-20 bg-black/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-16">Features Designed for the Non-Stop Professional</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Card 1: Security & Privacy -->
+                    <div class="bg-bb-base p-8 rounded-xl shadow-2xl border-t-4 border-bb-accent hover:shadow-bb-accent/20 transition duration-500 transform hover:scale-[1.02]">
+                        <div class="text-bb-accent text-4xl mb-4">
+                            <!-- Lock Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Unparalleled Privacy</h3>
+                        <p class="text-bb-silver">Powered by the **BlackBerry DTEK** security system, constantly monitoring and protecting your data, microphone, and camera access.</p>
+                        <a href="#" class="mt-4 inline-block text-bb-accent hover:text-bb-white transition duration-300 text-sm font-semibold">Read the Security Whitepaper &rarr;</a>
+                    </div>
+
+                    <!-- Card 2: Keyboard & Typing -->
+                    <div class="bg-bb-base p-8 rounded-xl shadow-2xl border-t-4 border-bb-secondary hover:shadow-bb-secondary/20 transition duration-500 transform hover:scale-[1.02]">
+                        <div class="text-bb-secondary text-4xl mb-4">
+                            <!-- Keyboard Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-keyboard"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.001"/><path d="M10 8h.001"/><path d="M14 8h.001"/><path d="M18 8h.001"/><path d="M8 12h.001"/><path d="M12 12h.001"/><path d="M16 12h.001"/><path d="M7 16h10"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">The Smart Keyboard</h3>
+                        <p class="text-bb-silver">Tactile **speed, accuracy, and gesture control**. Swipe to navigate, flick for predictive text, and program shortcuts with ease.</p>
+                        <a href="#" class="mt-4 inline-block text-bb-secondary hover:text-bb-white transition duration-300 text-sm font-semibold">Watch Typing Demo &rarr;</a>
+                    </div>
+
+                    <!-- Card 3: Battery & Durability -->
+                    <div class="bg-bb-base p-8 rounded-xl shadow-2xl border-t-4 border-bb-accent/80 hover:shadow-bb-accent/10 transition duration-500 transform hover:scale-[1.02]">
+                        <div class="text-bb-accent/80 text-4xl mb-4">
+                            <!-- Battery Charging Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-battery-charging"><path d="M15 7h1c2.2 0 3 1.2 3 3v4c0 1.8-.8 3-3 3h-1"/><path d="M9 7H8c-2.2 0-3 1.2-3 3v4c0 1.8.8 3 3 3h1"/><line x1="2" x2="2" y1="12" y2="12"/><path d="m14 20-2-5h3l-2-5"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">48-Hour Power</h3>
+                        <p class="text-bb-silver">A massive battery optimized by **AI efficiency** gives you two full days of demanding use. No more midday charging anxiety.</p>
+                        <a href="#" class="mt-4 inline-block text-bb-accent/80 hover:text-bb-white transition duration-300 text-sm font-semibold">See Power Management &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design & Specs Showcase Section -->
+        <section id="design" class="py-20 lg:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="md:grid md:grid-cols-2 md:gap-16 items-center">
+                    <!-- Mockup Image (Back/Side view) -->
+                    <div class="relative mb-12 md:mb-0 bg-bb-base rounded-xl p-6 shadow-2xl shadow-bb-secondary/30">
+                        <img src="https://placehold.co/1200x800/0ea5e9/171717?text=BlackBerry+SECURE+X+Back+View"
+                             alt="Mockup of the BlackBerry SECURE X side and back design, highlighting the aluminum frame and leather texture."
+                             class="rounded-lg border border-bb-border w-full h-auto object-cover transform -rotate-1 transition duration-500 hover:rotate-0"
+                             onerror="this.onerror=null; this.src='https://placehold.co/1200x800/0ea5e9/171717?text=Aluminum+Frame+%26+Leather+Texture';"
+                        >
+                        <div class="absolute top-4 left-4 bg-bb-secondary text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+                            Aerospace Grade Aluminum
+                        </div>
+                    </div>
+
+                    <!-- Text Content (Specs List) -->
+                    <div>
+                        <span class="text-bb-secondary font-semibold uppercase tracking-widest text-sm">Engineered for Excellence</span>
+                        <h2 class="text-4xl font-extrabold mt-2 mb-6">Premium Design and Core Specifications.</h2>
+                        <p class="text-bb-silver text-lg mb-8">
+                            Every component, from the aerospace aluminum frame to the custom-designed optics, is built to the highest standard for demanding users.
+                        </p>
+                        <ul class="space-y-3 text-neutral-300">
+                            <li class="flex justify-between items-center pb-2 border-b border-bb-border">
+                                <span class="font-medium text-bb-white">Display:</span>
+                                <span class="text-bb-silver">6.2" OLED, 120Hz Adaptive Refresh</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-bb-border">
+                                <span class="font-medium text-bb-white">Processor:</span>
+                                <span class="text-bb-silver">Snapdragon 8 Gen 3 for BlackBerry</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-bb-border">
+                                <span class="font-medium text-bb-white">Camera:</span>
+                                <span class="text-bb-silver">50MP Main Lens (OIS), 12MP Ultra-Wide</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-bb-border">
+                                <span class="font-medium text-bb-white">RAM / Storage:</span>
+                                <span class="text-bb-silver">12GB / 256GB or 512GB UFS 4.0</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-bb-border">
+                                <span class="font-medium text-bb-white">OS:</span>
+                                <span class="text-bb-silver">BlackBerry OS (based on Android)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productivity Section (Email & Hub Focus) -->
+        <section id="productivity" class="py-20 bg-bb-base">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-bb-accent font-semibold uppercase tracking-widest text-sm">Beyond a Smartphone</span>
+                <h2 class="text-4xl font-bold mb-6 mt-2">The BlackBerry Hub: All Your Communications. One Stream.</h2>
+                <p class="text-bb-silver text-xl mb-10">
+                    The legendary Hub centralizes email, texts, social media, and calendar notifications into a unified, actionable timeline. Efficiency is built-in.
+                </p>
+            </div>
+        </section>
+
+        <!-- New AI Assistant Section -->
+        <section id="assistant" class="py-20 bg-bb-dark">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-bb-accent font-semibold uppercase tracking-widest text-sm">Gemini AI Integration</span>
+                    <h2 class="text-4xl font-extrabold mt-2 mb-4">Intelligent Hub Assistant ✨</h2>
+                    <p class="text-bb-silver text-lg">
+                        Test the productivity power of the SECURE X. Input any professional task and receive an instant, actionable plan and a draft email.
+                    </p>
+                </div>
+
+                <div class="bg-bb-base p-8 rounded-xl shadow-2xl border border-bb-secondary/50">
+                    <label for="taskInput" class="block text-lg font-semibold mb-3 text-bb-white">Enter Your Professional Task:</label>
+                    <textarea id="taskInput" rows="3" class="w-full p-4 mb-4 rounded-lg bg-neutral-700 border border-bb-border text-bb-white placeholder-bb-silver focus:ring-bb-accent focus:border-bb-accent" placeholder="Example: Prepare the presentation slides for the Q3 financial review."></textarea>
+
+                    <button id="generateButton" onclick="generatePlan()" class="w-full bg-bb-accent hover:bg-blue-800 transition duration-300 text-white py-3 rounded-full shadow-lg font-bold text-lg transform hover:-translate-y-0.5 disabled:bg-neutral-600 disabled:cursor-not-allowed">
+                        Generate Optimized Action Plan ✨
+                    </button>
+
+                    <div id="loadingIndicator" class="hidden text-center mt-6">
+                        <div class="animate-spin inline-block w-6 h-6 border-[3px] border-current border-t-transparent text-bb-accent rounded-full" role="status">
+                        </div>
+                        <span class="ml-3 text-bb-silver">BlackBerry Hub AI is optimizing your workflow...</span>
+                    </div>
+
+                    <div id="outputContainer" class="mt-8 pt-6 border-t border-bb-border text-left">
+                        <h3 class="text-2xl font-bold text-bb-white mb-4 hidden" id="outputTitle">Generated Plan & Draft:</h3>
+                        <div id="planOutput" class="prose prose-invert max-w-none text-bb-silver">
+                            <!-- AI response will be injected here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Pre-Order CTA Banner -->
+        <section id="preorder" class="bg-bb-accent py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-black text-bb-white mb-4">Secure Your BlackBerry SECURE X.</h2>
+                <p class="text-blue-100 text-lg mb-8 max-w-2xl mx-auto font-medium">
+                    Limited stock available for the first production run. Reserve your device today and receive a complimentary premium leather case.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#" class="bg-bb-dark hover:bg-bb-base transition duration-300 text-bb-accent py-4 px-12 rounded-full shadow-lg font-extrabold text-lg transform hover:scale-105">
+                        Pre-Order Now
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 border-b border-bb-border pb-8 mb-8">
+                <!-- Logo/Branding -->
+                <div class="col-span-2 md:col-span-1">
+                    <div class="text-2xl font-black tracking-wider text-bb-white mb-2">
+                        <span class="text-bb-accent">B</span>lackBerry
+                    </div>
+                    <p class="text-bb-silver text-sm">The Professional Standard.</p>
+                </div>
+
+                <!-- Footer Links 1 (Product) -->
+                <div>
+                    <h5 class="text-lg font-semibold text-bb-white mb-3">Product</h5>
+                    <ul class="space-y-2 text-bb-silver text-sm">
+                        <li><a href="#design" class="hover:text-bb-accent transition">Specifications</a></li>
+                        <li><a href="#features" class="hover:text-bb-accent transition">Security (DTEK)</a></li>
+                        <li><a href="#productivity" class="hover:text-bb-accent transition">BlackBerry Hub</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Links 2 (Support) -->
+                <div>
+                    <h5 class="text-lg font-semibold text-bb-white mb-3">Support</h5>
+                    <ul class="space-y-2 text-bb-silver text-sm">
+                        <li><a href="#" class="hover:text-bb-accent transition">Contact Support</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">Warranty</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Links 3 (Company) -->
+                <div>
+                    <h5 class="text-lg font-semibold text-bb-white mb-3">Company</h5>
+                    <ul class="space-y-2 text-bb-silver text-sm">
+                        <li><a href="#" class="hover:text-bb-accent transition">About BlackBerry</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">Newsroom</a></li>
+                        <li><a href="#" class="hover:text-bb-accent transition">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="col-span-2 md:col-span-1">
+                    <h5 class="text-lg font-semibold text-bb-white mb-3">Stay Connected</h5>
+                    <div class="flex space-x-4 text-bb-silver">
+                        <a href="#" class="hover:text-bb-accent transition duration-300">
+                            <!-- X/Twitter Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2.1l-3.3-3.3c-2.3-2.3-1.4-5.6.8-7.8 1.8-1.8 4.2-2.8 6.6-2.8h.6c-2 1.6-4.6 2.6-7 2.8 2.2-1.7 4.9-2.7 7.7-2.7h.3c.9 0 1.8.1 2.7.3l.3.1z"/></svg>
+                        </a>
+                        <a href="#" class="hover:text-bb-accent transition duration-300">
+                            <!-- Instagram Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.5" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-neutral-500 text-sm mt-8">
+                &copy; 2024 BlackBerry Devices. All rights reserved. | <a href="#" class="hover:text-bb-white">Legal</a> | <a href="#" class="hover:text-bb-white">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Gemini API integration -->
+    <script>
+        const apiKey = ""; // API key is left empty for runtime provision
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+        // DOM elements
+        const taskInput = document.getElementById('taskInput');
+        const generateButton = document.getElementById('generateButton');
+        const loadingIndicator = document.getElementById('loadingIndicator');
+        const outputContainer = document.getElementById('planOutput');
+        const outputTitle = document.getElementById('outputTitle');
+
+        // Helper function for exponential backoff retry
+        async function fetchWithRetry(url, options, retries = 3) {
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.status === 429 && i < retries - 1) {
+                        const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+                    if (!response.ok) {
+                        throw new Error(`API call failed with status: ${response.status}`);
+                    }
+                    return response;
+                } catch (error) {
+                    if (i === retries - 1) throw error;
+                    // Will continue to retry based on the loop condition
+                }
+            }
+        }
+
+        async function generatePlan() {
+            const userTask = taskInput.value.trim();
+
+            if (!userTask) {
+                alert('Please enter a task for the Hub Assistant to optimize.');
+                return;
+            }
+
+            // UI State: Loading
+            generateButton.disabled = true;
+            loadingIndicator.classList.remove('hidden');
+            outputTitle.classList.add('hidden');
+            outputContainer.innerHTML = '';
+
+            const systemPrompt = "You are the BlackBerry SECURE X Hub Assistant, an AI designed for peak professional efficiency. Your role is to take a general user task and break it down into a concise, actionable 5-step plan with recommended tools/apps, followed by a professional, formal email draft related to the task. Use a sophisticated, confident, and highly efficient tone. Format the entire output using Markdown headings and bullet points for clarity and immediate readability.";
+
+            const payload = {
+                contents: [{ parts: [{ text: userTask }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const response = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const candidate = result.candidates?.[0];
+                let generatedText = "Error: Could not retrieve a valid plan from the AI.";
+
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    generatedText = candidate.content.parts[0].text;
+                }
+
+                // Simple Markdown to HTML conversion for display
+                const htmlContent = marked.parse(generatedText);
+                outputContainer.innerHTML = htmlContent;
+                outputTitle.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                outputContainer.innerHTML = `<p class="text-bb-accent">**Connection Error:** The Hub Assistant could not reach the server. Please check your connection or try again. (${error.message})</p>`;
+            } finally {
+                // UI State: Done
+                generateButton.disabled = false;
+                loadingIndicator.classList.add('hidden');
+            }
+        }
+    </script>
+    <!-- Marked.js for rendering markdown output -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.0.10/marked.min.js"></script>
+</body>
+</html>
